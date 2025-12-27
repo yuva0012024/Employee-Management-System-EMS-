@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100vw;
+  overflow-x: hidden;
+}
+section {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+}
+.part1 {
+  height: 100%;
+  width: 35%;
+  /* background: red; */
+  display: flex;
+  align-items: center;
+  background-color: black;
+  justify-content: center;
+}
+
+.part1 > form {
+  width: 80%;
+  /* background: green; */
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 10px;
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  box-shadow: 0 0 10px red;
+}
+.part1 > form > h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.part1 > form > .field > input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+}
+.part1 > form > .field > select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+}
+.field-gen {
+  padding: 20px;
+}
+
+.part1 > form > button {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  background: purple;
+}
+
+.part2 {
+  height: 100%;
+  width: 65%;
+  /* background: black; */
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding-top: 20px ;
+  flex-direction: column;
+  gap: 10px;
+  background-color: black;
+  color: white;
+}
+.part2 > table {
+  width: 90%;
+  background-color: red;
+ box-shadow: 0 0 10px red;
+  /* height: 95%; */
+  /* background-color: blue; */
+}
+.part2 > table .heading{
+    background: pink;
+    height: 40px;
+    background: purple;
+    color: white;
+}
+.heading > .id{
+    width: 10%;
+}
+.heading > .gen{
+    width: 15%;
+}
+.heading > .dpt{
+    width: 25%;
+}
+.heading > .name{
+    width: 50%;
+}
+.data{
+    background: pink;
+    height: 40px;
+}
+td{
+    text-align: center;
+}
